@@ -1,0 +1,141 @@
+[2025-08-07 10:26:53] Uncaught exception: Call to undefined function sanitize()
+Stack trace: #0 {main}
+[2025-08-07 10:27:20] Uncaught exception: Call to undefined function sanitize()
+Stack trace: #0 {main}
+[2025-08-07 11:24:43] Error: [2] Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\robb-revisi\index.php:111) in C:\xampp\htdocs\robb-revisi\auth.php on line 374
+[2025-08-07 11:24:43] Error: [2] session_start(): Cannot start session when headers already sent in C:\xampp\htdocs\robb-revisi\auth.php on line 381
+[2025-08-07 12:20:10] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:20:17] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:21:28] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:21:30] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:21:31] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:21:31] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:21:31] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:21:31] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:21:31] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:21:31] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:21:39] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:21:43] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:22:08] Error: [2] Use of undefined constant APP_NAME - assumed 'APP_NAME' (this will throw an Error in a future version of PHP) in C:\xampp\htdocs\robb-revisi\index.php on line 38
+[2025-08-07 12:22:08] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:22:24] Error: [2] Use of undefined constant APP_NAME - assumed 'APP_NAME' (this will throw an Error in a future version of PHP) in C:\xampp\htdocs\robb-revisi\index.php on line 38
+[2025-08-07 12:22:24] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:22:25] Error: [2] Use of undefined constant APP_NAME - assumed 'APP_NAME' (this will throw an Error in a future version of PHP) in C:\xampp\htdocs\robb-revisi\index.php on line 38
+[2025-08-07 12:22:25] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:22:27] Error: [2] Use of undefined constant APP_NAME - assumed 'APP_NAME' (this will throw an Error in a future version of PHP) in C:\xampp\htdocs\robb-revisi\index.php on line 38
+[2025-08-07 12:22:27] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:22:28] Error: [2] Use of undefined constant APP_NAME - assumed 'APP_NAME' (this will throw an Error in a future version of PHP) in C:\xampp\htdocs\robb-revisi\index.php on line 38
+[2025-08-07 12:22:28] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:22:39] Error: [2] Use of undefined constant APP_NAME - assumed 'APP_NAME' (this will throw an Error in a future version of PHP) in C:\xampp\htdocs\robb-revisi\index.php on line 38
+[2025-08-07 12:22:39] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:22:46] Error: [2] Use of undefined constant APP_NAME - assumed 'APP_NAME' (this will throw an Error in a future version of PHP) in C:\xampp\htdocs\robb-revisi\index.php on line 38
+[2025-08-07 12:22:46] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:22:59] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:25:11] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:25:12] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:25:12] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:25:12] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:25:12] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:25:29] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:25:30] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:25:30] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:25:30] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:25:40] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:25:41] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:25:42] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:25:42] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:25:42] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:25:42] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:26:24] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:27:20] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:27:21] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:34:37] Uncaught exception: Class 'MidtransConfig' not found
+Stack trace: #0 {main}
+[2025-08-07 12:45:59] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:01] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:02] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:02] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:02] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:02] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:02] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:03] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:03] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:03] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:03] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:03] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:03] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:04] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:04] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:04] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:04] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:05] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:05] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:05] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:05] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:05] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:05] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-07 12:46:06] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[2025-08-11 12:50:16] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:17] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:18] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:18] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:18] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:18] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:18] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:18] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:19] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:19] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:19] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:19] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:19] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:19] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:19] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:20] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:20] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:20] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:20] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:20] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:20] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:20] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:20] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:21] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:21] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[2025-08-11 12:50:21] Error: [2] require_once(vendor/autoload.php): failed to open stream: No such file or directory in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3

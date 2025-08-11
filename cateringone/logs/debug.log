@@ -1,0 +1,178 @@
+[07-Aug-2025 11:11:53 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:11:53 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:11:54 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:11:54 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:11:58 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:11:58 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:12:47 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:12:47 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:12:47 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:12:47 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:12:47 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:12:47 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:13:08 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:13:08 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:13:08 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:13:08 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:13:08 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:13:08 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:13:08 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:13:08 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:13:09 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:13:09 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:13:09 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:13:09 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:13:09 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:13:09 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:13:14 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:13:14 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:13:57 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 11:13:57 Asia/Jakarta] Order processing error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`luxe_dining`.`order_items`, CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`menu_item_id`) REFERENCES `products` (`id`))
+[07-Aug-2025 07:20:10 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:20:10 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:20:10 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:20:17 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:20:17 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:20:17 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:21:28 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:21:28 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:21:28 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:21:30 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:21:30 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:21:30 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:21:31 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:21:31 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:21:31 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:21:31 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:21:31 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:21:31 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:21:31 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:21:31 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:21:31 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:21:31 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:21:31 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:21:31 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:21:31 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:21:31 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:21:31 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:21:31 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:21:31 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:21:31 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:21:39 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:21:39 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:21:39 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:21:43 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:21:43 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:21:43 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:22:08 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 60
+[07-Aug-2025 07:22:08 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 61
+[07-Aug-2025 07:22:59 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:22:59 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:22:59 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:25:11 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:25:11 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:25:11 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:25:12 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:25:12 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:25:12 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:25:12 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:25:12 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:25:12 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:25:12 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:25:12 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:25:12 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:25:12 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:25:12 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:25:12 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:25:29 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:25:29 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:25:29 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:25:30 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:25:30 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:25:30 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:25:30 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:25:30 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:25:30 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:25:30 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:25:30 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:25:30 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:25:40 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:25:40 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:25:40 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:25:41 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:25:41 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:25:41 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:25:42 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:25:42 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:25:42 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:25:42 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:25:42 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:25:42 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:25:42 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:25:42 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:25:42 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:25:42 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:25:42 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:25:42 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:26:24 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:26:24 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:26:24 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:27:20 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:27:20 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:27:20 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 07:27:21 Europe/Berlin] PHP Notice:  Constant APP_URL already defined in C:\xampp\htdocs\robb-revisi\config.php on line 49
+[07-Aug-2025 07:27:21 Europe/Berlin] PHP Notice:  Constant SMTP_HOST already defined in C:\xampp\htdocs\robb-revisi\config.php on line 65
+[07-Aug-2025 07:27:21 Europe/Berlin] PHP Notice:  Constant SMTP_PORT already defined in C:\xampp\htdocs\robb-revisi\config.php on line 66
+[07-Aug-2025 12:45:59 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:01 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:02 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:02 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:02 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:02 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:02 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:03 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:03 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:03 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:03 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:03 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:03 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:04 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:04 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:04 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:04 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:05 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:05 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:05 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:05 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:05 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:05 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[07-Aug-2025 12:46:06 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\robb-revisi\midtrans_config.php on line 3
+[11-Aug-2025 12:43:14 Asia/Jakarta] Database connection failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it.
+
+[11-Aug-2025 12:50:16 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:17 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:18 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:18 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:18 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:18 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:18 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:18 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:19 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:19 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:19 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:19 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:19 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:19 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:19 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:20 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:20 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:20 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:20 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:20 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:20 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:20 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:20 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:21 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:21 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:21 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required 'vendor/autoload.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\cateringone\midtrans_config.php on line 3
+[11-Aug-2025 12:50:48 Asia/Jakarta] Order history error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'oi2.product_id' in 'IN/ALL/ANY subquery'
